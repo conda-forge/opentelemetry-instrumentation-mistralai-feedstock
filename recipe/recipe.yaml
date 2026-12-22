@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-mistralai
-  version: "0.64.1"
+  version: "0.64.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_mistralai-${{ version }}.tar.gz
-  sha256: fd78862aa7050293ed3ce4f12fcf017844a0d04457e48a742b9bc1b200b37935
+  sha256: 23c616da231ba9acc1ee29be1db90feb1ea2056efb6ca78d231c85abe977d0c0
 
 build:
   number: 0
